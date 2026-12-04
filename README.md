@@ -46,6 +46,28 @@ Simula o monitoramento energético de uma colônia marciana após os pousos da F
 - **Execução:** entre na pasta da Fase 03 e rode `python main.py todos`.
 - **Testes:** `python -m unittest discover -s tests -v`.
 
+### Fase 4 | SIGIC: Sistema Inteligente de Gerenciamento da Infraestrutura da Colônia
+
+**Status: concluída.**
+
+Etapa final do projeto integrador: representação de uma smart grid marciana com oito módulos e doze conexões ponderadas, análise de conectividade, otimização de rotas e distribuição energética por prioridades operacionais.
+
+- **Algoritmos:** BFS, DFS, Dijkstra, identificação de pontes e vértices de articulação.
+- **Estruturas:** listas, tuplas, dicionários, listas e matrizes de adjacência.
+- **Modelagem:** função quadrática de perda energética, cálculo diferencial e balanço de energia.
+- **Simulações:** oito cenários, incluindo falha de rota, isolamento e manutenção; critérios de sustentabilidade e governança ESG.
+- **Validação:** 36 testes automatizados, incluindo comparação independente dos caminhos mínimos entre os 64 pares de módulos.
+- **Tecnologias:** Python 3.8+ e biblioteca padrão, sem dependências externas.
+
+[Acesse a Fase 4](fase_04_sigic/) · [Mapa da rede (PDF)](fase_04_sigic/rede_colonia.pdf) · [Documentação (PDF)](fase_04_sigic/documentacao_complementar.pdf) · [Vídeo de apresentação](https://youtu.be/iYnoxosaTF8)
+
+```bash
+cd fase_04_sigic
+python codigo_fonte.py
+python codigo_fonte.py --demo
+python -m unittest discover -s arquivos_auxiliares -v
+```
+
 ### Rodar a Fase 2
 
 ```bash
@@ -67,10 +89,13 @@ A Fase 2 não exige dependências de terceiros. Para informações completas sob
 | --- | --- |
 | Programação | Funções, condições, laços e organização de módulos |
 | Estruturas de dados | Listas, dicionários, filas e histórico de estados |
-| Algoritmos | Busca linear e ordenação Bubble Sort |
+| Algoritmos | Busca linear, Bubble Sort, BFS, DFS e Dijkstra |
 | Modelagem | Regras para representar estados e prioridades da operação simulada |
 | Verificação | Casos de teste e validação de cenários |
 | Gestão energética e previsão | Regressão linear, priorização de cargas e balanço de energia da Fase 3 |
+
+| Grafos e otimização | Redes ponderadas, caminhos mínimos, conectividade e cálculo diferencial |
+| Sustentabilidade e governança | Eficiência energética, priorização de sistemas críticos e critérios ESG |
 
 ## Autor
 
